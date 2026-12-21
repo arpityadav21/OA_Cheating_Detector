@@ -1,0 +1,11 @@
+opencv-python
+mediapipe
+ultralytics
+scikit-learn
+pandas
+numpy
+joblib
+flask
+streamlit
+streamlit-webrtc
+av
