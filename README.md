@@ -24,13 +24,6 @@ Random Forest accuracy on five held-out recording sessions.
 ## Tech stack
 Python, OpenCV, MediaPipe, Ultralytics YOLO, scikit-learn, pandas, Flask, Streamlit
 
-## Setup
-```bash
-pip install -r requirements.txt
-python app.py
-```
-Then open http://127.0.0.1:5000. The training dataset is not included, so the training and evaluation scripts will not run without it.
-
 ## Limitations
 - Model accuracy is modest and needs more varied training data.
 - A prototype for learning, not for judging real candidates.
